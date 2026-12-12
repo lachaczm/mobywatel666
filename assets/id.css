@@ -207,3 +207,68 @@
     width: max-content;
     margin-left: auto;
 }
+
+/* Komponent PIN wedlug PinInputTextField z oficjalnego design systemu mObywatel:
+   4 pola 40x48, odstep 12, kropka 6 px, promien 4, obramowanie 1 px / 2 px focus. */
+.pin_grid{
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(4, 40px);
+    gap: 12px;
+    width: max-content;
+    margin-top: 12px;
+}
+
+.pin_cell{
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 48px;
+    border: 1px solid #d1d7e0;
+    border-radius: 4px;
+    background-color: white;
+}
+
+.pin_cell.focused{
+    border: 2px solid var(--text);
+}
+
+.pin_grid.error .pin_cell{
+    border-color: rgb(206, 29, 29);
+}
+
+.pin_bullet{
+    display: none;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: rgb(61, 61, 61);
+}
+
+.pin_cell.filled .pin_bullet{
+    display: block;
+}
+
+.pin_input{
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    border: none;
+    outline: none;
+    font-size: 16px;
+}
+
+.pin_error{
+    display: none;
+    color: rgb(206, 29, 29);
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+.pin_grid.error ~ .pin_error{
+    display: block;
+}
