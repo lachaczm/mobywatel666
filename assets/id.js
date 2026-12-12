@@ -13,7 +13,8 @@ if (date.getHours() >= 18){
 document.querySelector(".welcome").innerHTML = welcome;
 
 function toHome(){
-    location.href = '/vhsbywatel/home?' + params;
+    localStorage.setItem("authorized", "true");
+    location.href = 'home.html?' + params;
 }
 
 var input = document.querySelector(".password_input");
