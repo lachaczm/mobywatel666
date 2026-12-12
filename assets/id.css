@@ -9,7 +9,8 @@
 .password_box{
     width: 97%;
     margin-top: 20px;
-    height: 165px;
+    height: auto;
+    padding-bottom: 15px;
     background-color: white;
     margin-left: auto;
     margin-right: auto;
