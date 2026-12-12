@@ -24,10 +24,14 @@
     <div class="password_box">
         <div class="password_grid">
             <p class="password_text">Wpisz kod PIN</p>
-            <div class="input_holder">
-                <input class="password_input" type="password" inputmode="numeric" maxlength="8" autocomplete="off">
-                <div class="eye"></div>
+            <div class="pin_grid" id="pinGrid">
+                <div class="pin_cell"><span class="pin_bullet"></span></div>
+                <div class="pin_cell"><span class="pin_bullet"></span></div>
+                <div class="pin_cell"><span class="pin_bullet"></span></div>
+                <div class="pin_cell"><span class="pin_bullet"></span></div>
+                <input class="pin_input" id="pinInput" type="text" inputmode="numeric" maxlength="4" autocomplete="off" aria-label="Kod PIN">
             </div>
+            <p class="pin_error">Wpisz 4-cyfrowy kod PIN</p>
             <p class="forgot_password">Nie pamiętasz kodu PIN?</p>
         </div>
     </div>
