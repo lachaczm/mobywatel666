@@ -16,7 +16,7 @@ document.addEventListener("DOMContentLoaded", () => {
       localStorage.setItem("authorized", "true");
 
       // Pass along same params to next page
-      window.location.href = "/vhsbywatel/id?" + params;
+      window.location.href = "id.html?" + params;
     } else {
       error.textContent = "Nieprawidłowy klucz dostępu.";
     }
